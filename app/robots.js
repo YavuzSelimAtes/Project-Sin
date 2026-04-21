@@ -5,6 +5,6 @@ export default function robots() {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://www.evsahibiyapar.com/sitemap.xml',
+    sitemap: 'https://www.arabasahibiyapar.com/sitemap.xml',
   }
 }

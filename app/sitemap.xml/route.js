@@ -5,12 +5,12 @@ export async function GET() {
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.evsahibiyapar.com</loc>
+    <loc>https://www.arabasahibiyapar.com</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.evsahibiyapar.com/eviniarabanialirkeniyisiniiste</loc>
+    <loc>https://www.arabasahibiyapar.com/kimeviarabasiolsunistemezki</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
