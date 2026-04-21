@@ -15,15 +15,15 @@ export default function IyiFinansCampaign() {
 
   // Marka bilgilerini brands.js'den buraya kalıcı olarak gömdük.
   const currentBrand = useMemo(() => ({
-    id: "iyisinesor", 
-    name: "İyi Finans", 
-    theme: "theme-iyifinans", 
-    slogan: "Evini arabanı alırken iyisini iste!",
-    highlightWords: ["evini", "arabanı", "iyisini"],
-    logo: "/iyifinans-logo1.png",
-    logo2: "/iyifinans-logo2.png",
-    logo3: "/iyifinans-logo3.png",
-    color: "#00DB2E"
+    id: "sinpasasor", 
+    name: "Sinpaş", 
+    theme: "theme-sinpas", 
+    slogan: "Kim evi ya da arabası olsun istemez ki?",
+    highlightWords: ["evi", "arabası", "istemez"],
+    logo: "/sinpas-logo1.png",   
+    logo2: "/sinpas-logo2.png",  
+    logo3: "/sinpas-logo3.png",
+    color: "#64013D"
   }), []);
 
   useEffect(() => {

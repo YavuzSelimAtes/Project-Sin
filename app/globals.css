@@ -7,42 +7,37 @@
 :root {
   --background: #ffffff;
   --foreground: #2b2b2b;
-  --card: #2ab147;
+  --card: #832f61;
   --card-foreground: #1f2937;
   --popover: #ffffff;
   --popover-foreground: #1f2937;
-  
-  /* İyi Finans Ana Renkleri */
-  --primary: #00DB2E;
+  --primary: #64013D;
   --primary-foreground: #ffffff;
-  --secondary: #0641C8;
+  --secondary: #E3942D;
   --secondary-foreground: #ffffff;
-  --muted: #6b8cd8;
+  --muted: #fcebda;
   --muted-foreground: #ffffff;
-  --accent: rgb(0, 66, 151);
+  --accent: #ee8d0f;
   --accent-foreground: #ffffff;
-  
   --destructive: #ff4d4d;
   --destructive-foreground: #ffffff;
   --border: #e5e7eb;
   --input: #f1f5f9;
-  --ring: #00DB2E;
-  
-  --chart-1: #00DB2E;
-  --chart-2: #0641C8;
-  --chart-3: #6b8cd8;
+  --ring: #64013D;
+  --chart-1: #64013D;
+  --chart-2: #E3942D;
+  --chart-3: #fcebda;
   --chart-4: #e5e7eb;
   --chart-5: #ffffff;
   --radius: 0.5rem;
-  
   --sidebar: #f1f5f9;
   --sidebar-foreground: #1f2937;
-  --sidebar-primary: #00DB2E;
+  --sidebar-primary: #64013D;
   --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #0641C8;
+  --sidebar-accent: #E3942D;
   --sidebar-accent-foreground: #ffffff;
   --sidebar-border: #e5e7eb;
-  --sidebar-ring: #00DB2E;
+  --sidebar-ring: #64013D;
 }
 
 @theme inline {
