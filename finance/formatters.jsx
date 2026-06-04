@@ -24,7 +24,7 @@ export const generateMonthOptions = () => {
   today.setDate(1);
   const range = 5;
 
-  for (let i = range; i <= 17; i++) {
+  for (let i = range; i <= 24; i++) {
     const targetDate = new Date(today);
     targetDate.setMonth(today.getMonth() + i);
     const monthVal = targetDate.getMonth() + 1;
