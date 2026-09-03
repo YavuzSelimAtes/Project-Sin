@@ -9,11 +9,6 @@ export async function GET() {
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
-  <url>
-    <loc>https://www.arabasahibiyapar.com/kimeviarabasiolsunistemezki</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
 </urlset>
 `.trim();
 

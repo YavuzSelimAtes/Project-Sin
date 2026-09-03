@@ -7,25 +7,25 @@ import { Topbar } from "@/components/topbar"
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Sinpas YTS',
-  description: 'Sinpaş YTS tasarruf finansmanı hesaplama aracı.',
-  generator: 'Sinpaş YTS',
+  title: 'İyi Fİnans',
+  description: 'İyi Fİnans tasarruf finansmanı hesaplama aracı.',
+  generator: 'İyi Fİnans',
   icons: {
     icon: '/icon.ico',
     shortcut: '/icon.ico',
     apple: '/icon.ico',
   },
   openGraph: {
-    title: 'Sinpas YTS',
-    description: 'Kim evi ya da arabası olsun istemez ki?',
+    title: 'İyi Fİnans',
+    description: 'Evini arabanı alırken iyisini iste!',
     url: 'https://arabasahibiyapar.com',
-    siteName: 'Sinpaş YTS',
+    siteName: 'İyi Fİnans',
     images: [
       {
-        url: '/sinpas-logo1.png', 
+        url: '/iyifinans-logo1.png',
         width: 1200,
         height: 630,
-        alt: 'Sinpaş YTS Logo',
+        alt: 'İyi Fİnans Logo',
       },
     ],
     locale: 'tr_TR',
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Sinpaş YTS',
-    description: 'Kim evi ya da arabası olsun istemez ki?',
-    images: ['/sinpas-logo1.png'], 
+    title: 'İyi Fİnans',
+    description: 'Evini arabanı alırken iyisini iste!',
+    images: ['/iyifinans-logo1.png'],
   },
 }
 
